@@ -1,14 +1,14 @@
 {
   "ativo": "ETH",
-  "atualizado_em": "2026-12-16T19:40:27.257162+00:00",
-  "spot": 1348.0,
+  "atualizado_em": "2026-12-17T01:07:53.898083+00:00",
+  "spot": 1379.98,
   "fonte_spot": "binance",
   "fonte_opcoes": "deribit",
   "dias_alvo_vencimento_curto": 2.0,
   "vencimentos_disponiveis": [
-    "2026-12-17T08:00:00+00:00",
     "2026-12-18T08:00:00+00:00",
-    "2026-12-19T08:00:00+00:00"
+    "2026-12-19T08:00:00+00:00",
+    "2026-12-20T08:00:00+00:00"
   ],
-  "n_contratos": 158
+  "n_contratos": 156
 }
