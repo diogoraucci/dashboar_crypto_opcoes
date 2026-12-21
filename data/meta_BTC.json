@@ -1,14 +1,14 @@
 {
   "ativo": "BTC",
-  "atualizado_em": "2026-12-21T17:07:24.677701+00:00",
-  "spot": 45167.44,
+  "atualizado_em": "2026-12-21T23:38:04.948547+00:00",
+  "spot": 44963.84,
   "fonte_spot": "binance",
   "fonte_opcoes": "deribit",
   "dias_alvo_vencimento_curto": 2.0,
   "vencimentos_disponiveis": [
-    "2026-12-22T08:00:00+00:00",
     "2026-12-23T08:00:00+00:00",
-    "2026-12-24T08:00:00+00:00"
+    "2026-12-24T08:00:00+00:00",
+    "2026-12-25T08:00:00+00:00"
   ],
-  "n_contratos": 112
+  "n_contratos": 220
 }
